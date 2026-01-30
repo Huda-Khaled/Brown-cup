@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Cafe warm color palette */
+    --background: 35 30% 96%;
+    --foreground: 25 30% 12%;
+
+    --card: 35 25% 94%;
+    --card-foreground: 25 30% 12%;
+
+    --popover: 35 25% 94%;
+    --popover-foreground: 25 30% 12%;
+
+    /* Rich espresso brown */
+    --primary: 25 45% 22%;
+    --primary-foreground: 35 30% 96%;
+
+    /* Warm beige */
+    --secondary: 35 25% 88%;
+    --secondary-foreground: 25 30% 18%;
+
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Coffee accent */
+    --accent: 30 40% 35%;
+    --accent-foreground: 35 30% 96%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 85%;
+    --input: 30 20% 85%;
+    --ring: 25 45% 22%;
+
+    --radius: 0.75rem;
+
+    /* Custom cafe tokens */
+    --cafe-cream: 40 35% 92%;
+    --cafe-espresso: 20 50% 15%;
+    --cafe-mocha: 25 35% 30%;
+    --cafe-latte: 35 30% 75%;
+    --cafe-gold: 38 70% 50%;
+  }
+
+  .dark {
+    --background: 20 25% 8%;
+    --foreground: 35 25% 92%;
+
+    --card: 20 20% 12%;
+    --card-foreground: 35 25% 92%;
+
+    --popover: 20 20% 12%;
+    --popover-foreground: 35 25% 92%;
+
+    --primary: 35 40% 75%;
+    --primary-foreground: 20 25% 10%;
+
+    --secondary: 25 20% 18%;
+    --secondary-foreground: 35 25% 92%;
+
+    --muted: 25 15% 20%;
+    --muted-foreground: 35 15% 60%;
+
+    --accent: 30 35% 45%;
+    --accent-foreground: 35 30% 96%;
+
+    --destructive: 0 55% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 15% 22%;
+    --input: 25 15% 22%;
+    --ring: 35 40% 75%;
+
+    --cafe-cream: 35 20% 25%;
+    --cafe-espresso: 20 30% 8%;
+    --cafe-mocha: 25 25% 40%;
+    --cafe-latte: 30 20% 50%;
+    --cafe-gold: 38 60% 45%;
+  }
+}
+
+/* Custom font imports */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
